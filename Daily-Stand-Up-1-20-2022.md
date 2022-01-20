@@ -1,10 +1,10 @@
 _**Andrew**_
 
-Working On : &emsp; 
+Working On : &emsp; Finished P1, powerpoint
 
-Roadblocks : &emsp;&nbsp; 
+Roadblocks : &emsp;&nbsp; None
 
-Continuing : &emsp;&ensp; 
+Continuing : &emsp;&ensp; Do presentation
 
 ------------------------------------------------------------------------------------
 
